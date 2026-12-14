@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inscripción a Deportes Municipales — Marcos Paz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PANTALLA 1: BIENVENIDA INTERACTIVA (5 SEGUNDOS) -->
+  <section id="pantalla-bienvenida" class="splash-screen">
+    <div class="splash-card">
+      <span class="splash-badge">Municipio de Marcos Paz • Deportes</span>
+      <h1 class="splash-title">Inscripción a Deportes Municipales, Marcos Paz</h1>
+      <p class="splash-subtitle">Sistema de consulta de sedes, horarios y preinscripción deportiva</p>
+      <div class="splash-loader">
+        <div class="splash-bar"></div>
+      </div>
+      <button id="btn-saltar-intro" class="btn-secundario">Continuar ahora</button>
+    </div>
+  </section>
+
+  <!-- PANTALLA 2: PEDIR NOMBRE AL USUARIO -->
+  <section id="pantalla-nombre" class="nombre-screen oculto">
+    <div class="nombre-card">
+      <span class="badge-verde">Paso 1 de 2</span>
+      <h2>Bienvenido/a al Portal Deportivo</h2>
+      <p>Por favor, ingresá tu nombre para brindarte una atención personalizada:</p>
+      <form id="form-nombre" class="form-nombre">
+        <input
+          type="text"
+          id="input-nombre-usuario"
+          placeholder="Escribí tu nombre..."
+          required
+          autocomplete="given-name"
+        />
+        <button type="submit" class="btn-principal-grande">Ingresar al Portal</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- PANTALLA 3: PORTAL PRINCIPAL -->
+  <div id="portal-principal" class="oculto">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div>
+          <span class="topbar-sub">Municipio de Marcos Paz</span>
+          <h1 class="topbar-title">Inscripción a Deportes Municipales, Marcos Paz</h1>
+        </div>
+        <div class="saludo-usuario" id="saludo-usuario"></div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- BUSCADOR Y OPCIONES DE DEPORTES -->
+      <section class="panel-busqueda">
+        <h2 id="titulo-buscador">¿Qué deporte deseás consultar?</h2>
+        <p class="texto-ayuda">Escribí el nombre de un deporte o seleccioná una de las opciones disponibles:</p>
+
+        <div class="buscador-wrapper">
+          <input
+            type="text"
+            id="buscador"
+            autocomplete="off"
+            placeholder="Buscar deporte (ej: Futsal, Taekwondo, Básquet, Hockey...)"
+            aria-label="Buscar deporte"
+          />
+          <div id="sugerencias" class="sugerencias-lista oculto"></div>
+        </div>
+
+        <div id="botones-deportes" class="grid-botones-deportes"></div>
+      </section>
+
+      <!-- FICHA DEL DEPORTE SELECCIONADO + PREINSCRIPCIÓN -->
+      <section id="detalle-deporte" class="panel-detalle oculto"></section>
+    </main>
+
+    <!-- PIE DE PÁGINA INSTITUCIONAL -->
+    <footer class="footer-institucional">
+      <p>
+        Desarrollado por <strong>Angelina Monge</strong> y <strong>Valeria Monge</strong>,
+        estudiantes de la Carrera <strong>Tecnicatura en Ciencias de Datos e IA</strong>, del <strong>ISFT N°244</strong>.
+      </p>
+      <p>Proyecto final de <strong>Inglés Técnico II</strong> — Profesor <strong>Marcos Degano</strong>.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
