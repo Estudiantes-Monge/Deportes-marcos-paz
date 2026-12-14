@@ -1,4 +1,4 @@
-#Municipal Sports Demand & Pre-Registration Portal — Marcos Paz
+## Municipal Sports Demand & Pre-Registration Portal — Marcos Paz
 
 ## Overview
 This project analyzes demand, capacity, and waiting lists for municipal children's and youth sports programs in Marcos Paz, Buenos Aires. Furthermore, it provides an interactive web interface where users can search for sports, check neighborhood, UMI/venue address, and schedules, and complete a pre-registration or join a waiting list when spots are full.
@@ -13,7 +13,7 @@ Deportes-marcos-paz/
 ├── style.css                 # Institutional styling and responsive layout
 ├── app.js                    # Interactive search and pre-registration/waiting-list logic
 └── README.md                 # Project documentation
-Dependencies
+##Dependencies
 Python 3
 
 pandas library
@@ -57,4 +57,4 @@ Course: Inglés Técnico II (Final Integrative Project)
 Instructor: Prof. Marcos Degano
 
 License
-This project is licensed under the MIT License for academic and educational purpose
+This project is licensed under the MIT License for academic and educational purposes.
