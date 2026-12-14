@@ -13,7 +13,7 @@ Deportes-marcos-paz/
 ├── style.css                 # Institutional styling and responsive layout
 ├── app.js                    # Interactive search and pre-registration/waiting-list logic
 └── README.md                 # Project documentation
-##Dependencies
+## Dependencies
 Python 3
 
 pandas library
